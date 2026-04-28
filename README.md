@@ -358,55 +358,7 @@ Callbacks: EarlyStopping, ReduceLROnPlateau
 - [ ] Real-time monitoring and retraining pipeline
 - [ ] Explainability dashboard
 
-## Troubleshooting
-
-### Out of Memory
-- Reduce batch size from 256 to 128 or 64
-- Reduce WINDOW from 720 to 480
-- Use GPU instead of CPU
-
-### Slow Training
-- Use GPU (5-10x faster)
-- Reduce epochs or grid search points
-- Increase STEP from 6 to 12 (sample every 2 hours instead of hourly)
-
-### Poor Results
-- Check data preprocessing (no NaN values?)
-- Verify train/val/test split is chronological
-- Try more epochs (increase patience in EarlyStopping)
-- Verify normalization is fitted only on training data
-
-### Import Errors
-```bash
-pip install --upgrade tensorflow keras scikit-learn
-```
-
-## Citation
-
-If you use this project for research or coursework, please cite:
-
-```bibtex
-@project{jena_temperature_forecast_2024,
-  title={Jena Climate 24-Hour Temperature Forecasting with Deep Learning},
-  author={Your Names},
-  year={2024},
-  url={https://github.com/yourusername/neural-nets}
-}
-```
-
-## License
-
-This project is provided for educational and research purposes. The Jena Climate Dataset is publicly available.
-
-## Contact & Questions
-
-For questions about the project:
-- Check the inline code comments in the notebook
-- Review the Final Summary Report (Phase 10)
-- Refer to the "Key Findings" section above
-
----
 
 **Last Updated:** April 2024  
 **Status:** Complete  
-**Maintainer:** Your Team Name
+**Maintainer:** Team 84
